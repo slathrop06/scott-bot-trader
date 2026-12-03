@@ -34845,5 +34845,122 @@
     "ts": "2026-12-02T15:20:02.927754Z",
     "status": "ok",
     "note": "closed 0 positions, 0 round-trips"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T15:46:11.579178Z",
+    "status": "workflow_started",
+    "note": "event=schedule run_id=47142516777"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T15:46:27.597180Z",
+    "status": "deps_ready",
+    "note": "pip install completed"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T15:46:29.286882Z",
+    "status": "imports_ok",
+    "note": "src.* all importable"
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T15:46:31.073189Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "morning",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T15:47:19.504949Z",
+    "equity_start": 84241.94,
+    "picks_response": {
+      "picks": [
+        {
+          "symbol": "AMD",
+          "confidence": "high",
+          "catalyst": "Premarket gap +6.23% on heavy volume (~8M shares) with no negative news \u2014 strong relative strength breakout",
+          "smart_money_signals": "Insider cluster buy (8 buyers in 30d), 86% analyst buy, top-9 WSB rank, Stocktwits 79% bullish on 30 msgs",
+          "rationale": "Rare stack of strong price action + insider cluster + analyst conviction + retail chatter \u2014 best setup on the board"
+        },
+        {
+          "symbol": "AVGO",
+          "confidence": "medium",
+          "catalyst": "Premarket +1.61% with positive Asia-Pacific distribution deal news",
+          "smart_money_signals": "House cluster buy (2 congresspeople), Stocktwits 93% bullish, 93% analyst buy \u2014 very high conviction street rating",
+          "rationale": "Clean stack of Congress cluster buy + top-tier analyst conviction + bullish retail with a mild positive catalyst"
+        },
+        {
+          "symbol": "INTC",
+          "confidence": "medium",
+          "catalyst": "Premarket +4.43% on massive 28M volume driven by Tesla custom AI chip manufacturing talks",
+          "smart_money_signals": "Stocktwits 72% bullish on 30 msgs; analyst base weak (31.5%) but news is the clear driver",
+          "rationale": "Specific high-impact news catalyst with gap-up and heavy volume outweighs tepid alt-data"
+        }
+      ],
+      "market_take": "Mixed tape with mega-cap tech soft but semis/AI names gapping up on company-specific catalysts",
+      "skipped_movers": [
+        "BAC: heavy insider & House selling, down premarket, Stocktwits 40% \u2014 skip",
+        "ADBE: analyst downgrade, Stocktwits 14% bearish, House selling \u2014 skip",
+        "NFLX: Stocktwits 21% bearish despite insider cluster, price down \u2014 skip",
+        "COST: heavy insider selling + mixed analyst PT cuts \u2014 skip",
+        "AAPL: heavy insider selling (9 sells), antitrust loss, price down \u2014 skip",
+        "META: EU DSA breach overhang, Stocktwits 40%, price down \u2014 skip",
+        "MSFT: heavy insider selling, price down despite House cluster \u2014 skip",
+        "JPM: House net selling, no clear catalyst, price down \u2014 skip",
+        "MA: no strong catalyst, price down \u2014 skip",
+        "NKE: weak analyst base (28%), no catalyst \u2014 skip",
+        "CAT: modest move, thin signals \u2014 skip",
+        "CVX: price down despite positive signals \u2014 skip"
+      ],
+      "mode": "loose"
+    },
+    "orders": [
+      {
+        "status": "submitted",
+        "confidence": "high",
+        "rationale": "Rare stack of strong price action + insider cluster + analyst conviction + retail chatter \u2014 best setup on the board",
+        "symbol": "AMD",
+        "qty": 58,
+        "entry_price_est": 479.21500000000003,
+        "stop_price": 474.42,
+        "take_price": 488.8,
+        "order_id": "6a96add1-ba32-4766-b924-bc53e15f04c3"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Clean stack of Congress cluster buy + top-tier analyst conviction + bullish retail with a mild positive catalyst",
+        "symbol": "AVGO",
+        "qty": 81,
+        "entry_price_est": 340.2,
+        "stop_price": 336.8,
+        "take_price": 347.0,
+        "order_id": "fe9a8611-ab9b-48a8-92ed-a1963f7ce99d"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Specific high-impact news catalyst with gap-up and heavy volume outweighs tepid alt-data",
+        "symbol": "INTC",
+        "qty": 446,
+        "entry_price_est": 62.25,
+        "stop_price": 61.63,
+        "take_price": 63.5,
+        "order_id": "1125a6fa-0eb4-4478-8b05-cbc2a2341712"
+      }
+    ]
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T15:47:19.568166Z",
+    "status": "ok",
+    "note": "3 orders submitted"
   }
 ]
