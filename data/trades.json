@@ -35061,5 +35061,105 @@
     "ts": "2026-12-03T17:07:13.557754Z",
     "status": "ok",
     "note": "3 orders submitted"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T20:00:00.105377Z",
+    "status": "eod_workflow_started",
+    "note": "event=schedule run_id=47191081487"
+  },
+  {
+    "type": "eod_attempt",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T20:00:24.002703Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "eod",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T20:00:24.522669Z",
+    "equity_end": 85623.11,
+    "daily_pnl_usd": 1381.17,
+    "daily_pct": 1.6395,
+    "flatten": {
+      "closed": [
+        "AMD",
+        "AVGO"
+      ],
+      "raw_response_count": 2
+    }
+  },
+  {
+    "type": "trade",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T20:00:24.644137Z",
+    "symbol": "AMD",
+    "qty": 58,
+    "entry_price": 479.42,
+    "entry_ts": "2026-12-03T15:47:20.233551Z",
+    "entry_order_id": "6a96add1-ba32-4766-b924-bc53e15f04c3",
+    "exit_price": 488.8481,
+    "exit_ts": "2026-12-03T16:02:59.526966Z",
+    "exit_order_id": "13b1dbe5-7f2c-4474-82fe-9df63a46e39c",
+    "exit_reason": "bracket",
+    "pnl_usd": 546.83,
+    "pnl_pct": 1.9666
+  },
+  {
+    "type": "trade",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T20:00:24.644137Z",
+    "symbol": "INTC",
+    "qty": 446,
+    "entry_price": 62.2463,
+    "entry_ts": "2026-12-03T15:47:21.738583Z",
+    "entry_order_id": "1125a6fa-0eb4-4478-8b05-cbc2a2341712",
+    "exit_price": 63.5211,
+    "exit_ts": "2026-12-03T16:05:35.234228Z",
+    "exit_order_id": "6da272d6-ded8-432f-ad21-f221e1b54c87",
+    "exit_reason": "bracket",
+    "pnl_usd": 568.56,
+    "pnl_pct": 2.048
+  },
+  {
+    "type": "trade",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T20:00:24.644137Z",
+    "symbol": "CRM",
+    "qty": 577,
+    "entry_price": 176.5072,
+    "entry_ts": "2026-12-03T17:07:16.849478Z",
+    "entry_order_id": "22d79abc-80bc-4a3a-8398-24d8f0508f89",
+    "exit_price": 180.2307,
+    "exit_ts": "2026-12-03T18:51:04.644399Z",
+    "exit_order_id": "a4124333-5665-4c5e-a671-c494cc36fd7f",
+    "exit_reason": "bracket",
+    "pnl_usd": 2148.47,
+    "pnl_pct": 2.1096
+  },
+  {
+    "type": "trade",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T20:00:24.644137Z",
+    "symbol": "ORCL",
+    "qty": 935,
+    "entry_price": 109.1295,
+    "entry_ts": "2026-12-03T17:07:15.753110Z",
+    "entry_order_id": "cadc0da8-f255-4670-967f-8040e5b69cdb",
+    "exit_price": 107.92,
+    "exit_ts": "2026-12-03T19:27:32.135405Z",
+    "exit_order_id": "8e19c6d1-3575-42ea-9351-b5e21b1903d0",
+    "exit_reason": "bracket",
+    "pnl_usd": -1130.87,
+    "pnl_pct": -1.1083
+  },
+  {
+    "type": "eod_attempt",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T20:00:24.811439Z",
+    "status": "ok",
+    "note": "closed 2 positions, 4 round-trips"
   }
 ]
