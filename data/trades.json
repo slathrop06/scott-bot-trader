@@ -34962,5 +34962,104 @@
     "ts": "2026-12-03T15:47:19.568166Z",
     "status": "ok",
     "note": "3 orders submitted"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T17:05:48.638485Z",
+    "status": "intraday_workflow_started",
+    "note": "event=schedule run_id=47158395500"
+  },
+  {
+    "type": "intraday_mid_attempt",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T17:06:10.178143Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "morning",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T17:07:13.189953Z",
+    "equity_start": 85611.28,
+    "picks_response": {
+      "picks": [
+        {
+          "symbol": "CRM",
+          "confidence": "high",
+          "catalyst": "Post-earnings drift continuing +2.77% after Q3 print with analyst PT adjustments, breaking out on volume",
+          "smart_money_signals": "Insider cluster buy (11 buyers, 11:3 ratio), WSB chatter 28x normal at rank #6, Stocktwits 92% bullish, 73% analyst buy",
+          "rationale": "Rare stack of insider cluster + explosive social + post-earnings momentum \u2014 strongest multi-signal setup on the board"
+        },
+        {
+          "symbol": "AMD",
+          "confidence": "medium",
+          "catalyst": "Strong intraday momentum +8.65% on 14M volume with no negative news",
+          "smart_money_signals": "Insider cluster buy (8 buyers), top-9 WSB, Stocktwits 80% bullish, 86% analyst buy (17 strong buys)",
+          "rationale": "Momentum breakout confirmed by multi-signal smart money support despite heavier insider sell count"
+        },
+        {
+          "symbol": "ORCL",
+          "confidence": "medium",
+          "catalyst": "Positive news flow (Kern Medical partnership expansion) driving +3% move with clean tape",
+          "smart_money_signals": "Net insider buying, Stocktwits 100% bullish, 85% analyst buy (15 strong buys / 25 buys)",
+          "rationale": "Clean catalyst + overwhelming analyst and retail sentiment with zero insider selling"
+        }
+      ],
+      "market_take": "Risk-on tape with semis and software leading; QQQ +1.9% supports long bias.",
+      "skipped_movers": [
+        "INTC: zero smart-money score and weak 31% analyst buy despite price pop",
+        "BAC: heavy insider + congressional selling, price down",
+        "AAPL: 9 insider sells and price down on antitrust loss",
+        "ADBE: RBC PT cut, Stocktwits 11% bullish, price down",
+        "PLTR: 125 insider sells vs 10 buys \u2014 12:1 sell ratio disqualifies despite cluster flag",
+        "META: EU DSA probe overhang despite good signals",
+        "NFLX: Stocktwits 38% bullish and price down",
+        "TSLA: AI chip project cancellation is a negative catalyst"
+      ],
+      "mode": "loose"
+    },
+    "orders": [
+      {
+        "status": "submitted",
+        "confidence": "high",
+        "rationale": "Rare stack of insider cluster + explosive social + post-earnings momentum \u2014 strongest multi-signal setup on the board",
+        "symbol": "CRM",
+        "qty": 577,
+        "entry_price_est": 176.66500000000002,
+        "stop_price": 174.9,
+        "take_price": 180.2,
+        "order_id": "22d79abc-80bc-4a3a-8398-24d8f0508f89"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Momentum breakout confirmed by multi-signal smart money support despite heavier insider sell count",
+        "symbol": "AMD",
+        "qty": 211,
+        "entry_price_est": 483.0,
+        "stop_price": 478.17,
+        "take_price": 492.66,
+        "order_id": "b02790f0-d83a-4160-b0d1-9921ca0d5454"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Clean catalyst + overwhelming analyst and retail sentiment with zero insider selling",
+        "symbol": "ORCL",
+        "qty": 935,
+        "entry_price_est": 109.03,
+        "stop_price": 107.94,
+        "take_price": 111.21,
+        "order_id": "cadc0da8-f255-4670-967f-8040e5b69cdb"
+      }
+    ]
+  },
+  {
+    "type": "intraday_mid_attempt",
+    "date": "2026-12-03",
+    "ts": "2026-12-03T17:07:13.557754Z",
+    "status": "ok",
+    "note": "3 orders submitted"
   }
 ]
