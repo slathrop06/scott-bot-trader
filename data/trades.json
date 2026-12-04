@@ -35161,5 +35161,26 @@
     "ts": "2026-12-03T20:00:24.811439Z",
     "status": "ok",
     "note": "closed 2 positions, 4 round-trips"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-04",
+    "ts": "2026-12-04T09:09:01.948999Z",
+    "status": "intraday_workflow_started",
+    "note": "event=schedule run_id=47303804606"
+  },
+  {
+    "type": "intraday_mid_attempt",
+    "date": "2026-12-04",
+    "ts": "2026-12-04T09:09:26.635466Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "intraday_mid_attempt",
+    "date": "2026-12-04",
+    "ts": "2026-12-04T09:09:26.766982Z",
+    "status": "blocked",
+    "note": "Market is closed."
   }
 ]
