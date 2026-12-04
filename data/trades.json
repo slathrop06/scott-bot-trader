@@ -35250,5 +35250,26 @@
     "ts": "2026-12-04T21:26:33.269362Z",
     "status": "blocked",
     "note": "Market is closed."
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-04",
+    "ts": "2026-12-04T22:23:33.781845Z",
+    "status": "intraday_workflow_started",
+    "note": "event=schedule run_id=47437682611"
+  },
+  {
+    "type": "intraday_late_attempt",
+    "date": "2026-12-04",
+    "ts": "2026-12-04T22:23:55.232136Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "intraday_late_attempt",
+    "date": "2026-12-04",
+    "ts": "2026-12-04T22:23:55.283956Z",
+    "status": "blocked",
+    "note": "Market is closed."
   }
 ]
