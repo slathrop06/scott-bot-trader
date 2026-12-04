@@ -1,19 +1,9 @@
 {
-  "ts": "2026-12-03T17:07:13.551060Z",
-  "equity": 85620.59,
+  "ts": "2026-12-04T08:51:40.592448Z",
+  "equity": 85581.76,
   "last_equity": 84241.94,
-  "cash": 57785.75,
-  "buying_power": 1984.81,
-  "all_time_return_pct": -14.3794,
-  "positions": [
-    {
-      "symbol": "AVGO",
-      "qty": 81,
-      "avg_entry_price": 340.3899,
-      "current_price": 343.6,
-      "market_value": 27831.6,
-      "unrealized_pl": 260.02,
-      "unrealized_pl_pct": 0.943
-    }
-  ]
+  "cash": 85581.76,
+  "buying_power": 342327.04,
+  "all_time_return_pct": -14.4182,
+  "positions": []
 }
