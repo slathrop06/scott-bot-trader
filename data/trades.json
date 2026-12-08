@@ -35393,5 +35393,40 @@
     "ts": "2026-12-08T06:17:34.532534Z",
     "status": "ok",
     "note": "closed 0 positions, 0 round-trips"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-08",
+    "ts": "2026-12-08T23:58:54.218336Z",
+    "status": "workflow_started",
+    "note": "event=schedule run_id=48191743463"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-08",
+    "ts": "2026-12-08T23:59:13.375848Z",
+    "status": "deps_ready",
+    "note": "pip install completed"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-08",
+    "ts": "2026-12-08T23:59:15.535359Z",
+    "status": "imports_ok",
+    "note": "src.* all importable"
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-08",
+    "ts": "2026-12-08T23:59:16.942937Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-08",
+    "ts": "2026-12-08T23:59:17.164969Z",
+    "status": "blocked",
+    "note": "Market is closed."
   }
 ]
