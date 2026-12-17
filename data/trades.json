@@ -36129,5 +36129,99 @@
     "ts": "2026-12-17T18:18:37.043820Z",
     "status": "ok",
     "note": "3 orders submitted"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-17",
+    "ts": "2026-12-17T19:36:54.622529Z",
+    "status": "intraday_workflow_started",
+    "note": "event=schedule run_id=50140095694"
+  },
+  {
+    "type": "intraday_late_attempt",
+    "date": "2026-12-17",
+    "ts": "2026-12-17T19:37:17.024288Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "morning",
+    "date": "2026-12-17",
+    "ts": "2026-12-17T19:37:59.468962Z",
+    "equity_start": 85420.87,
+    "picks_response": {
+      "picks": [
+        {
+          "symbol": "AMD",
+          "confidence": "high",
+          "catalyst": "Gap up +9.15% on Wells Fargo Buy reiteration ($650 PT) + reports of easing US chip export restrictions to China",
+          "smart_money_signals": "86% analyst buy (17SB/34B), stocktwits 92% bullish on 30 msgs, top-5 WSB ticker, House buy by Cisneros \u2014 offset by 3 insider sells",
+          "rationale": "Strongest catalyst stack on the board: fresh analyst reiteration + geopolitical tailwind + momentum + social confirmation"
+        },
+        {
+          "symbol": "GOOGL",
+          "confidence": "medium",
+          "catalyst": "+4.91% breakout on broad megacap AI strength with no contradicting news",
+          "smart_money_signals": "Insider cluster buy (8 distinct buyers in 30d), 87% analyst buy (20SB/39B), House net buying",
+          "rationale": "Rare 8-insider cluster buy backs the price move \u2014 smart-money edge without needing a specific catalyst"
+        },
+        {
+          "symbol": "MS",
+          "confidence": "medium",
+          "catalyst": "+3.47% with fresh Colovore data-center infrastructure investment news",
+          "smart_money_signals": "Insider cluster buy (6 distinct buyers, 6:1 buy/sell ratio) \u2014 unusually strong for a megabank",
+          "rationale": "6-insider cluster buy is a high-conviction smart-money signal pairing with a positive catalyst and trending price"
+        }
+      ],
+      "market_take": "Broad risk-on rally led by semis and AI megacaps on chip-export easing headlines.",
+      "skipped_movers": [
+        "ORCL: strong signals but no catalyst and lagging the group",
+        "INTC: weak alt-data (31% analyst buy), no news driver",
+        "PLTR: 113 insider sells vs 9 buys \u2014 net selling despite cluster-buy flag",
+        "AVGO: thin smart-money stack, just riding semi beta",
+        "QQQ: ETF, stocktwits only 33% bullish",
+        "META: 24 insider sells in 30d is a clear disqualifier",
+        "CAT: zero alt-data signals",
+        "BAC: JPM lowered PT, weak signal score",
+        "GS: heavy insider selling"
+      ],
+      "mode": "loose"
+    },
+    "orders": [
+      {
+        "status": "submitted",
+        "confidence": "high",
+        "rationale": "Strongest catalyst stack on the board: fresh analyst reiteration + geopolitical tailwind + momentum + social confirmation",
+        "symbol": "AMD",
+        "qty": 158,
+        "entry_price_est": 500.99,
+        "stop_price": 495.98,
+        "take_price": 511.01,
+        "order_id": "3f70c776-b528-4195-a778-cb2b43ca707b"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Rare 8-insider cluster buy backs the price move \u2014 smart-money edge without needing a specific catalyst",
+        "symbol": "GOOGL",
+        "qty": 283,
+        "entry_price_est": 280.005,
+        "stop_price": 277.2,
+        "take_price": 285.61,
+        "order_id": "789fc006-4f2f-464e-9a08-875966d906de"
+      },
+      {
+        "status": "failed",
+        "symbol": "MS",
+        "error": "{\"base_price\":\"167.81\",\"code\":42210000,\"message\":\"stop_loss.stop_price must be \\u003c= base_price - 0.01\"}"
+      }
+    ]
+  },
+  {
+    "type": "intraday_late_attempt",
+    "date": "2026-12-17",
+    "ts": "2026-12-17T19:37:59.637725Z",
+    "status": "ok",
+    "note": "3 orders submitted"
   }
 ]
