@@ -1,46 +1,55 @@
 {
-  "ts": "2026-12-17T19:37:59.632710Z",
-  "equity": 85428.41,
+  "ts": "2026-12-17T22:22:01.183333Z",
+  "equity": 83355.39,
   "last_equity": 85573.67,
-  "cash": -78150.55,
-  "buying_power": 66260.86,
-  "all_time_return_pct": -14.5716,
+  "cash": -157308.85,
+  "buying_power": 44624.47,
+  "all_time_return_pct": -16.6446,
   "positions": [
+    {
+      "symbol": "AMD",
+      "qty": 158,
+      "avg_entry_price": 501.0019,
+      "current_price": 494.89,
+      "market_value": 78192.62,
+      "unrealized_pl": -965.68,
+      "unrealized_pl_pct": -1.22
+    },
     {
       "symbol": "AMZN",
       "qty": 108,
       "avg_entry_price": 259.57,
-      "current_price": 259.14,
-      "market_value": 27987.12,
-      "unrealized_pl": -46.44,
-      "unrealized_pl_pct": -0.166
+      "current_price": 258.55,
+      "market_value": 27923.4,
+      "unrealized_pl": -110.16,
+      "unrealized_pl_pct": -0.393
     },
     {
       "symbol": "GOOGL",
       "qty": 283,
       "avg_entry_price": 280.08,
-      "current_price": 280.065,
-      "market_value": 79258.4,
-      "unrealized_pl": -4.25,
-      "unrealized_pl_pct": -0.005
+      "current_price": 277.81,
+      "market_value": 78620.23,
+      "unrealized_pl": -642.41,
+      "unrealized_pl_pct": -0.81
     },
     {
       "symbol": "MSFT",
       "qty": 64,
       "avg_entry_price": 441.29,
-      "current_price": 439.46,
-      "market_value": 28125.44,
-      "unrealized_pl": -117.12,
-      "unrealized_pl_pct": -0.415
+      "current_price": 440.46,
+      "market_value": 28189.44,
+      "unrealized_pl": -53.12,
+      "unrealized_pl_pct": -0.188
     },
     {
       "symbol": "NVDA",
       "qty": 205,
       "avg_entry_price": 137.49,
-      "current_price": 137.6,
-      "market_value": 28208.0,
-      "unrealized_pl": 22.54,
-      "unrealized_pl_pct": 0.08
+      "current_price": 135.31,
+      "market_value": 27738.55,
+      "unrealized_pl": -446.91,
+      "unrealized_pl_pct": -1.586
     }
   ]
 }
