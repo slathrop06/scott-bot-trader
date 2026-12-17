@@ -35983,5 +35983,38 @@
     "ts": "2026-12-16T22:32:06.865030Z",
     "status": "blocked",
     "note": "Market is closed."
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-17",
+    "ts": "2026-12-17T00:38:51.858825Z",
+    "status": "eod_workflow_started",
+    "note": "event=schedule run_id=49943254208"
+  },
+  {
+    "type": "eod_attempt",
+    "date": "2026-12-17",
+    "ts": "2026-12-17T00:39:10.106012Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "eod",
+    "date": "2026-12-17",
+    "ts": "2026-12-17T00:39:10.340837Z",
+    "equity_end": 85573.67,
+    "daily_pnl_usd": 0.0,
+    "daily_pct": 0.0,
+    "flatten": {
+      "closed": [],
+      "note": "No open positions."
+    }
+  },
+  {
+    "type": "eod_attempt",
+    "date": "2026-12-17",
+    "ts": "2026-12-17T00:39:10.506691Z",
+    "status": "ok",
+    "note": "closed 0 positions, 0 round-trips"
   }
 ]
