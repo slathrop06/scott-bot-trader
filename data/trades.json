@@ -36339,5 +36339,26 @@
     "ts": "2026-12-18T18:02:27.878600Z",
     "status": "ok",
     "note": "3 orders submitted"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T19:34:54.051256Z",
+    "status": "intraday_workflow_started",
+    "note": "event=schedule run_id=50372812853"
+  },
+  {
+    "type": "intraday_late_attempt",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T19:35:15.780953Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "intraday_late_attempt",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T19:35:16.171817Z",
+    "status": "blocked",
+    "note": "Buying power $0.00 below $5000 minimum \u2014 account is too deployed to take new trades."
   }
 ]
