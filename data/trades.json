@@ -36230,5 +36230,114 @@
     "ts": "2026-12-17T22:35:37.975910Z",
     "status": "eod_workflow_started",
     "note": "event=schedule run_id=50174384167"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T18:01:22.385217Z",
+    "status": "workflow_started",
+    "note": "event=schedule run_id=50355704101"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T18:01:39.365257Z",
+    "status": "deps_ready",
+    "note": "pip install completed"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T18:01:41.717958Z",
+    "status": "imports_ok",
+    "note": "src.* all importable"
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T18:01:43.261112Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "morning",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T18:02:27.696215Z",
+    "equity_start": 89405.46,
+    "picks_response": {
+      "picks": [
+        {
+          "symbol": "AMZN",
+          "confidence": "high",
+          "catalyst": "Gap up +2.79% premarket on broad tech rally with no negative headlines (Bond game sequel modestly positive)",
+          "smart_money_signals": "Insider cluster buy (6 buyers, 14 buys), House cluster buy (3 buys by McGuire + Salazar), 93% stocktwits bullish, 94.3% analyst buy (19SB/47B)",
+          "rationale": "Rare stack of insider cluster + congressional cluster + near-universal analyst conviction with clean gap up."
+        },
+        {
+          "symbol": "PLTR",
+          "confidence": "high",
+          "catalyst": "+5.22% premarket gap on no news \u2014 pure relative strength / momentum continuation",
+          "smart_money_signals": "Insider cluster buy (3 buyers), WSB chatter 9.5x normal at rank #20, Stocktwits 88% bullish on 30 msgs, 76% analyst buy",
+          "rationale": "Biggest gap in universe combined with strongest retail/social signal \u2014 momentum + smart money alignment."
+        },
+        {
+          "symbol": "XOM",
+          "confidence": "medium",
+          "catalyst": "Mizuho upgrade to Outperform with $192 PT, driving +2.22% gap",
+          "smart_money_signals": "Insider cluster buy with 11 distinct buyers (unusually broad), 78% stocktwits bullish",
+          "rationale": "Clean analyst upgrade catalyst plus unusually wide insider buying cluster provides sector diversification from tech picks."
+        }
+      ],
+      "market_take": "Risk-on tape with QQQ +2% and mega-cap tech leading \u2014 favor momentum names with confirming smart-money stacks.",
+      "skipped_movers": [
+        "TSLA: Cybercab crash headline overhangs the gap despite good alt-data \u2014 skip",
+        "AMD: heavy insider selling (0 buys/2 sells) contradicts the rally \u2014 skip",
+        "NVDA: DOJ probe headlines + House net selling (5 sells) create overhang",
+        "BA: zero insider buys vs 9 sellers \u2014 heavy insider selling disqualifier",
+        "NKE: stock down -2.45% and stocktwits only 36% bullish on bearish analyst mix",
+        "AAPL: heavy insider selling, no insider buys",
+        "META: 20 insider sells, zero buys \u2014 disqualifier",
+        "SBUX: heavy insider selling, 50% stocktwits, weak analyst mix",
+        "QQQ: ETF with no edge signal",
+        "DIS/GOOGL/ORCL: decent but outranked by the three picks"
+      ],
+      "mode": "loose"
+    },
+    "orders": [
+      {
+        "status": "submitted",
+        "confidence": "high",
+        "rationale": "Rare stack of insider cluster + congressional cluster + near-universal analyst conviction with clean gap up.",
+        "symbol": "AMZN",
+        "qty": 110,
+        "entry_price_est": 265.885,
+        "stop_price": 263.23,
+        "take_price": 271.2,
+        "order_id": "db41f022-605e-4f4c-ab13-21b5f593d5ea"
+      },
+      {
+        "status": "failed",
+        "symbol": "PLTR",
+        "error": "{\"base_price\":\"203.52\",\"code\":42210000,\"message\":\"take_profit.limit_price must be \\u003e= base_price + 0.01\"}"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Clean analyst upgrade catalyst plus unusually wide insider buying cluster provides sector diversification from tech picks.",
+        "symbol": "XOM",
+        "qty": 192,
+        "entry_price_est": 153.44,
+        "stop_price": 151.91,
+        "take_price": 156.51,
+        "order_id": "d464187a-9aa9-4602-ac30-57efe9c7b1bb"
+      }
+    ]
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T18:02:27.878600Z",
+    "status": "ok",
+    "note": "3 orders submitted"
   }
 ]
