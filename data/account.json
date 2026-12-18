@@ -1,55 +1,55 @@
 {
-  "ts": "2026-12-17T22:22:01.183333Z",
-  "equity": 83355.39,
-  "last_equity": 85573.67,
-  "cash": -157308.85,
-  "buying_power": 44624.47,
-  "all_time_return_pct": -16.6446,
+  "ts": "2026-12-18T17:58:15.917884Z",
+  "equity": 88946.43,
+  "last_equity": 86413.03,
+  "cash": -157308.86,
+  "buying_power": 60279.36,
+  "all_time_return_pct": -11.0536,
   "positions": [
     {
       "symbol": "AMD",
       "qty": 158,
       "avg_entry_price": 501.0019,
-      "current_price": 494.89,
-      "market_value": 78192.62,
-      "unrealized_pl": -965.68,
-      "unrealized_pl_pct": -1.22
+      "current_price": 510.19,
+      "market_value": 80610.02,
+      "unrealized_pl": 1451.72,
+      "unrealized_pl_pct": 1.834
     },
     {
       "symbol": "AMZN",
       "qty": 108,
       "avg_entry_price": 259.57,
-      "current_price": 258.55,
-      "market_value": 27923.4,
-      "unrealized_pl": -110.16,
-      "unrealized_pl_pct": -0.393
+      "current_price": 265.08,
+      "market_value": 28628.64,
+      "unrealized_pl": 595.08,
+      "unrealized_pl_pct": 2.123
     },
     {
       "symbol": "GOOGL",
       "qty": 283,
       "avg_entry_price": 280.08,
-      "current_price": 277.81,
-      "market_value": 78620.23,
-      "unrealized_pl": -642.41,
-      "unrealized_pl_pct": -0.81
+      "current_price": 282.295,
+      "market_value": 79889.49,
+      "unrealized_pl": 626.85,
+      "unrealized_pl_pct": 0.791
     },
     {
       "symbol": "MSFT",
       "qty": 64,
       "avg_entry_price": 441.29,
-      "current_price": 440.46,
-      "market_value": 28189.44,
-      "unrealized_pl": -53.12,
-      "unrealized_pl_pct": -0.188
+      "current_price": 448.03,
+      "market_value": 28673.92,
+      "unrealized_pl": 431.36,
+      "unrealized_pl_pct": 1.527
     },
     {
       "symbol": "NVDA",
       "qty": 205,
       "avg_entry_price": 137.49,
-      "current_price": 135.31,
-      "market_value": 27738.55,
-      "unrealized_pl": -446.91,
-      "unrealized_pl_pct": -1.586
+      "current_price": 138.81,
+      "market_value": 28456.05,
+      "unrealized_pl": 270.59,
+      "unrealized_pl_pct": 0.96
     }
   ]
 }
