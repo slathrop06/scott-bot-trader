@@ -36360,5 +36360,45 @@
     "ts": "2026-12-18T19:35:16.171817Z",
     "status": "blocked",
     "note": "Buying power $0.00 below $5000 minimum \u2014 account is too deployed to take new trades."
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T22:30:31.549637Z",
+    "status": "eod_workflow_started",
+    "note": "event=schedule run_id=50402056189"
+  },
+  {
+    "type": "eod_attempt",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T22:30:47.740452Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "eod",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T22:30:48.061166Z",
+    "equity_end": 90343.43,
+    "daily_pnl_usd": 3930.4,
+    "daily_pct": 4.5484,
+    "flatten": {
+      "closed": [
+        "AMD",
+        "AMZN",
+        "GOOGL",
+        "MSFT",
+        "NVDA",
+        "XOM"
+      ],
+      "raw_response_count": 6
+    }
+  },
+  {
+    "type": "eod_attempt",
+    "date": "2026-12-18",
+    "ts": "2026-12-18T22:30:48.248806Z",
+    "status": "ok",
+    "note": "closed 6 positions, 0 round-trips"
   }
 ]
