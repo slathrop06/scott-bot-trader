@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-22T02:48:36.770770Z",
-  "equity": 95873.07,
-  "last_equity": 90108.72,
-  "cash": 95873.07,
-  "buying_power": 383492.28,
-  "all_time_return_pct": -4.1269,
+  "ts": "2026-12-22T19:48:42.105836Z",
+  "equity": 95866.63,
+  "last_equity": 95866.63,
+  "cash": 95866.63,
+  "buying_power": 383466.52,
+  "all_time_return_pct": -4.1334,
   "positions": []
 }
