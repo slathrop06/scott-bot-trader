@@ -36489,5 +36489,111 @@
     "ts": "2026-12-22T01:03:35.727783Z",
     "status": "ok",
     "note": "closed 0 positions, 0 round-trips"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-22",
+    "ts": "2026-12-22T19:52:02.239072Z",
+    "status": "workflow_started",
+    "note": "event=schedule run_id=51154162277"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-22",
+    "ts": "2026-12-22T19:52:25.044384Z",
+    "status": "deps_ready",
+    "note": "pip install completed"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-22",
+    "ts": "2026-12-22T19:52:27.631309Z",
+    "status": "imports_ok",
+    "note": "src.* all importable"
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-22",
+    "ts": "2026-12-22T19:52:30.393658Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "morning",
+    "date": "2026-12-22",
+    "ts": "2026-12-22T19:53:20.302961Z",
+    "equity_start": 95866.63,
+    "picks_response": {
+      "picks": [
+        {
+          "symbol": "XOM",
+          "confidence": "medium",
+          "catalyst": "Relative strength \u2014 up +1.5% premarket while QQQ down -1.74% and semis selling off hard; crude strength with no contradicting news",
+          "smart_money_signals": "Insider cluster buy with 11 distinct buyers in 30d (unusually broad), stocktwits 80% bullish",
+          "rationale": "Only name combining positive price action against a red tape with a genuine insider cluster buy \u2014 classic defensive rotation setup."
+        },
+        {
+          "symbol": "MA",
+          "confidence": "medium",
+          "catalyst": "Mastercard SpendingPulse reported +5.7% YoY US holiday retail sales \u2014 their own proprietary bullish data print, stock gapping +1.3% against a weak tape",
+          "smart_money_signals": "91% analyst buy (14SB/35B), stocktwits 88% bullish on 30 msgs",
+          "rationale": "Self-generated positive catalyst with relative strength vs. QQQ -1.7%, clean tape with no insider selling flag."
+        },
+        {
+          "symbol": "CVX",
+          "confidence": "low",
+          "catalyst": "Relative strength +1.88% on an otherwise red tape, energy bid alongside XOM",
+          "smart_money_signals": "Stocktwits 100% bullish, 81% analyst buy",
+          "rationale": "Energy rotation confirmation trade \u2014 small single insider sale is not disqualifying and tape action is the tell."
+        }
+      ],
+      "market_take": "Risk-off tape with semis leading declines on export restrictions; energy and defensives showing relative strength.",
+      "skipped_movers": [
+        "NVDA: 10/10 alt-data but gapping down -4.9% on export restriction headlines \u2014 stop would trigger instantly",
+        "AMD: same export-restriction hit, down -6.25%, 13 insider sells",
+        "AVGO: 36 insider sells overwhelms the House cluster buy",
+        "PLTR: 45 insider sells including CFO, red tape",
+        "INTC: weak analyst base (31% buy), China AI deal could be caught in export restrictions",
+        "CAT: fresh securities class action lawsuit filed",
+        "SBUX: trivial news catalyst, insider selling, weak analyst coverage"
+      ],
+      "mode": "loose"
+    },
+    "orders": [
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Only name combining positive price action against a red tape with a genuine insider cluster buy \u2014 classic defensive rotation setup.",
+        "symbol": "XOM",
+        "qty": 199,
+        "entry_price_est": 158.875,
+        "stop_price": 157.29,
+        "take_price": 162.05,
+        "order_id": "d00b8a82-96ef-4510-a6c3-6099af04cb3f"
+      },
+      {
+        "status": "failed",
+        "symbol": "MA",
+        "error": "{\"base_price\":\"667.7\",\"code\":42210000,\"message\":\"stop_loss.stop_price must be \\u003c= base_price - 0.01\"}"
+      },
+      {
+        "status": "submitted",
+        "confidence": "low",
+        "rationale": "Energy rotation confirmation trade \u2014 small single insider sale is not disqualifying and tape action is the tell.",
+        "symbol": "CVX",
+        "qty": 152,
+        "entry_price_est": 207.935,
+        "stop_price": 205.86,
+        "take_price": 212.09,
+        "order_id": "2811d328-2b5b-4778-baff-c49d7fde2fa0"
+      }
+    ]
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-22",
+    "ts": "2026-12-22T19:53:20.478436Z",
+    "status": "ok",
+    "note": "3 orders submitted"
   }
 ]
