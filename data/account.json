@@ -1,9 +1,37 @@
 {
-  "ts": "2026-12-22T19:48:42.105836Z",
-  "equity": 95866.63,
+  "ts": "2026-12-22T20:45:08.713594Z",
+  "equity": 95934.95,
   "last_equity": 95866.63,
-  "cash": 95866.63,
-  "buying_power": 383466.52,
-  "all_time_return_pct": -4.1334,
-  "positions": []
+  "cash": 32586.28,
+  "buying_power": 205243.14,
+  "all_time_return_pct": -4.0651,
+  "positions": [
+    {
+      "symbol": "CVX",
+      "qty": 152,
+      "avg_entry_price": 208.35,
+      "current_price": 208.59,
+      "market_value": 31705.68,
+      "unrealized_pl": 36.48,
+      "unrealized_pl_pct": 0.115
+    },
+    {
+      "symbol": "DIS",
+      "qty": 379,
+      "avg_entry_price": 132.23,
+      "current_price": 132.22,
+      "market_value": 50111.38,
+      "unrealized_pl": -3.79,
+      "unrealized_pl_pct": -0.008
+    },
+    {
+      "symbol": "XOM",
+      "qty": 199,
+      "avg_entry_price": 158.85,
+      "current_price": 159.02,
+      "market_value": 31644.98,
+      "unrealized_pl": 33.83,
+      "unrealized_pl_pct": 0.107
+    }
+  ]
 }

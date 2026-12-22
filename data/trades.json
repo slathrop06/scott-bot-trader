@@ -36595,5 +36595,93 @@
     "ts": "2026-12-22T19:53:20.478436Z",
     "status": "ok",
     "note": "3 orders submitted"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-22",
+    "ts": "2026-12-22T20:43:57.823831Z",
+    "status": "intraday_workflow_started",
+    "note": "event=schedule run_id=51165115926"
+  },
+  {
+    "type": "intraday_late_attempt",
+    "date": "2026-12-22",
+    "ts": "2026-12-22T20:44:20.523319Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "morning",
+    "date": "2026-12-22",
+    "ts": "2026-12-22T20:45:08.157261Z",
+    "equity_start": 95927.93,
+    "picks_response": {
+      "picks": [
+        {
+          "symbol": "COST",
+          "confidence": "high",
+          "catalyst": "Holiday retail strength (MA SpendingPulse +5.7% YoY) + relative strength, up +1.37% on a red tape",
+          "smart_money_signals": "Insider cluster buy with 16 buyers in 30d (16 buys vs only 5 sells), House buy from Gilbert Cisneros, Stocktwits 83% bullish",
+          "rationale": "Only rare 16-insider cluster buy on the board, confirmed by price breaking out green while mega-cap tech bleeds."
+        },
+        {
+          "symbol": "MA",
+          "confidence": "medium",
+          "catalyst": "Own SpendingPulse report showing +5.7% holiday retail growth \u2014 specific bullish data point driving +1.54% gain against red market",
+          "smart_money_signals": "91% analyst buy (14SB/35B), Stocktwits 88% bullish",
+          "rationale": "Self-published positive consumer data with relative strength and strong analyst conviction \u2014 clean catalyst setup."
+        },
+        {
+          "symbol": "DIS",
+          "confidence": "medium",
+          "catalyst": "Relative strength +1.12% while market sells off, no negative news",
+          "smart_money_signals": "Insider cluster buy (8 buyers, 23 buys in 30d), 87% analyst buy (11SB/23B)",
+          "rationale": "Green on a red day with 8-insider cluster buy and strong analyst backing \u2014 momentum + smart money stack."
+        }
+      ],
+      "market_take": "Tape is risk-off with mega-cap semis (NVDA, AMD, AVGO) down 2-6%; rotation into consumer/retail names showing relative strength.",
+      "skipped_movers": [
+        "NVDA: strong alt-data but S&P credit downgrade + CEO succession news drove -5% gap down, catalyst contradicts signals",
+        "AMD: 13 insider sells vs 0 buys, heavy selling disqualifier despite House buys",
+        "AVGO: 36 insider sells in 30d \u2014 heavy selling disqualifier",
+        "INTC: weak signals, only 31% analyst bullish, no catalyst",
+        "CAT: securities class action lawsuit filed \u2014 legal overhang",
+        "ORCL: thin signal score, Japan-specific earnings news not material",
+        "GS: insider selling + Goldman issuing sell ratings on others",
+        "ADBE: 13 insider sells vs 3 buys, only 33% analyst bullish",
+        "CRM: mixed insider flow, weak news catalyst"
+      ],
+      "mode": "loose"
+    },
+    "orders": [
+      {
+        "status": "failed",
+        "symbol": "COST",
+        "error": "{\"base_price\":\"1047.57\",\"code\":42210000,\"message\":\"stop_loss.stop_price must be \\u003c= base_price - 0.01\"}"
+      },
+      {
+        "status": "failed",
+        "symbol": "MA",
+        "error": "{\"base_price\":\"669.59\",\"code\":42210000,\"message\":\"stop_loss.stop_price must be \\u003c= base_price - 0.01\"}"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Green on a red day with 8-insider cluster buy and strong analyst backing \u2014 momentum + smart money stack.",
+        "symbol": "DIS",
+        "qty": 775,
+        "entry_price_est": 130.95499999999998,
+        "stop_price": 129.65,
+        "take_price": 133.57,
+        "order_id": "772b37d2-1991-4843-b814-7c425dd38317"
+      }
+    ]
+  },
+  {
+    "type": "intraday_late_attempt",
+    "date": "2026-12-22",
+    "ts": "2026-12-22T20:45:08.718761Z",
+    "status": "ok",
+    "note": "3 orders submitted"
   }
 ]
