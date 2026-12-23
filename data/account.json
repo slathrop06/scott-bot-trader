@@ -1,55 +1,73 @@
 {
-  "ts": "2026-12-23T20:31:05.769143Z",
-  "equity": 97987.9,
+  "ts": "2026-12-23T23:48:59.195241Z",
+  "equity": 98761.85,
   "last_equity": 95759.68,
-  "cash": -166713.81,
-  "buying_power": 25618.39,
-  "all_time_return_pct": -2.0121,
+  "cash": -215404.24,
+  "buying_power": 18048.09,
+  "all_time_return_pct": -1.2381,
   "positions": [
     {
       "symbol": "CVX",
       "qty": 152,
       "avg_entry_price": 208.35,
-      "current_price": 207.97,
-      "market_value": 31611.44,
-      "unrealized_pl": -57.76,
-      "unrealized_pl_pct": -0.182
+      "current_price": 208.7,
+      "market_value": 31722.4,
+      "unrealized_pl": 53.2,
+      "unrealized_pl_pct": 0.168
     },
     {
       "symbol": "DIS",
       "qty": 1016,
       "avg_entry_price": 132.8278,
-      "current_price": 134.69,
-      "market_value": 136845.04,
-      "unrealized_pl": 1892.04,
-      "unrealized_pl_pct": 1.402
+      "current_price": 134.94,
+      "market_value": 137099.04,
+      "unrealized_pl": 2146.04,
+      "unrealized_pl_pct": 1.59
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 84,
+      "avg_entry_price": 288.72,
+      "current_price": 289.72,
+      "market_value": 24336.48,
+      "unrealized_pl": 84.0,
+      "unrealized_pl_pct": 0.346
+    },
+    {
+      "symbol": "JPM",
+      "qty": 79,
+      "avg_entry_price": 309.3411,
+      "current_price": 309.5,
+      "market_value": 24450.5,
+      "unrealized_pl": 12.55,
+      "unrealized_pl_pct": 0.051
     },
     {
       "symbol": "NVDA",
       "qty": 232,
       "avg_entry_price": 138.74,
-      "current_price": 139.6651,
-      "market_value": 32402.3,
-      "unrealized_pl": 214.62,
-      "unrealized_pl_pct": 0.667
+      "current_price": 141.2,
+      "market_value": 32758.4,
+      "unrealized_pl": 570.72,
+      "unrealized_pl_pct": 1.773
     },
     {
       "symbol": "PLTR",
       "qty": 155,
       "avg_entry_price": 207.48,
-      "current_price": 207.76,
-      "market_value": 32202.8,
-      "unrealized_pl": 43.4,
-      "unrealized_pl_pct": 0.135
+      "current_price": 207.37,
+      "market_value": 32142.35,
+      "unrealized_pl": -17.05,
+      "unrealized_pl_pct": -0.053
     },
     {
       "symbol": "XOM",
       "qty": 199,
       "avg_entry_price": 158.85,
-      "current_price": 158.99,
-      "market_value": 31639.01,
-      "unrealized_pl": 27.86,
-      "unrealized_pl_pct": 0.088
+      "current_price": 159.08,
+      "market_value": 31656.92,
+      "unrealized_pl": 45.77,
+      "unrealized_pl_pct": 0.145
     }
   ]
 }
