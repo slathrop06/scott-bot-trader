@@ -1,37 +1,55 @@
 {
-  "ts": "2026-12-23T19:27:24.841684Z",
-  "equity": 98041.31,
+  "ts": "2026-12-23T20:31:05.769143Z",
+  "equity": 97987.9,
   "last_equity": 95759.68,
-  "cash": -69891.98,
-  "buying_power": 190645.29,
-  "all_time_return_pct": -1.9587,
+  "cash": -166713.81,
+  "buying_power": 25618.39,
+  "all_time_return_pct": -2.0121,
   "positions": [
     {
       "symbol": "CVX",
       "qty": 152,
       "avg_entry_price": 208.35,
-      "current_price": 208.68,
-      "market_value": 31719.36,
-      "unrealized_pl": 50.16,
-      "unrealized_pl_pct": 0.158
+      "current_price": 207.97,
+      "market_value": 31611.44,
+      "unrealized_pl": -57.76,
+      "unrealized_pl_pct": -0.182
     },
     {
       "symbol": "DIS",
-      "qty": 775,
-      "avg_entry_price": 132.23,
-      "current_price": 134.8301,
-      "market_value": 104493.33,
-      "unrealized_pl": 2015.08,
-      "unrealized_pl_pct": 1.966
+      "qty": 1016,
+      "avg_entry_price": 132.8278,
+      "current_price": 134.69,
+      "market_value": 136845.04,
+      "unrealized_pl": 1892.04,
+      "unrealized_pl_pct": 1.402
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 232,
+      "avg_entry_price": 138.74,
+      "current_price": 139.6651,
+      "market_value": 32402.3,
+      "unrealized_pl": 214.62,
+      "unrealized_pl_pct": 0.667
+    },
+    {
+      "symbol": "PLTR",
+      "qty": 155,
+      "avg_entry_price": 207.48,
+      "current_price": 207.76,
+      "market_value": 32202.8,
+      "unrealized_pl": 43.4,
+      "unrealized_pl_pct": 0.135
     },
     {
       "symbol": "XOM",
       "qty": 199,
       "avg_entry_price": 158.85,
-      "current_price": 159.4,
-      "market_value": 31720.6,
-      "unrealized_pl": 109.45,
-      "unrealized_pl_pct": 0.346
+      "current_price": 158.99,
+      "market_value": 31639.01,
+      "unrealized_pl": 27.86,
+      "unrealized_pl_pct": 0.088
     }
   ]
 }
