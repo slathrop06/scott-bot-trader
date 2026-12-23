@@ -36690,5 +36690,122 @@
     "ts": "2026-12-22T23:36:27.772719Z",
     "status": "eod_workflow_started",
     "note": "event=schedule run_id=51199284602"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-23",
+    "ts": "2026-12-23T19:30:59.124283Z",
+    "status": "workflow_started",
+    "note": "event=schedule run_id=51419529871"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-23",
+    "ts": "2026-12-23T19:31:16.633164Z",
+    "status": "deps_ready",
+    "note": "pip install completed"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-23",
+    "ts": "2026-12-23T19:31:18.554300Z",
+    "status": "imports_ok",
+    "note": "src.* all importable"
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-23",
+    "ts": "2026-12-23T19:31:20.487789Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "morning",
+    "date": "2026-12-23",
+    "ts": "2026-12-23T19:32:11.841925Z",
+    "equity_start": 97922.87,
+    "picks_response": {
+      "picks": [
+        {
+          "symbol": "NVDA",
+          "confidence": "high",
+          "catalyst": "Premarket gap +2.09% on SpaceX $250B chip purchase report for 2027; broad positive AI demand news flow",
+          "smart_money_signals": "10/10 alt-data: insider cluster buy (5 buyers), House cluster buy (4 buys/Newhouse+Salazar), #1 WSB, 87% stocktwits bullish, 82% analyst buy",
+          "rationale": "Perfect signal stack with concrete catalyst and gap-up momentum \u2014 rare alignment of smart money, retail, and news."
+        },
+        {
+          "symbol": "DIS",
+          "confidence": "medium",
+          "catalyst": "Dual analyst price target hikes (Needham $135\u2192$160, Goldman $143\u2192$155) with +1.99% premarket gap",
+          "smart_money_signals": "Insider cluster buy (8 buyers), 95% stocktwits bullish, 87% analyst buy",
+          "rationale": "Clean catalyst + smart-money combo with strong premarket follow-through on upgrade news."
+        },
+        {
+          "symbol": "PLTR",
+          "confidence": "medium",
+          "catalyst": "Modest premarket strength with WSB chatter 2x normal",
+          "smart_money_signals": "Insider cluster buy (3 buyers), 93% stocktwits bullish, 76% analyst buy, WSB rank #21 at 2x volume",
+          "rationale": "Strong smart-money stack despite minor European headline headwind; retail momentum building."
+        }
+      ],
+      "market_take": "Risk-on tone with AI/tech leadership and broad bullish alt-data signals across megacaps.",
+      "skipped_movers": [
+        "AVGO: 36 insider sells (heavy selling) disqualifies despite upgrade",
+        "GOOGL: price down and stocktwits 25% bullish contradicts insider buying",
+        "GE: analyst downgrade conflicts with price action",
+        "NFLX: no catalyst, thin alt-data",
+        "CAT: no news catalyst, weak signal score",
+        "SHOP: weak catalyst, thin smart-money",
+        "QQQ: ETF, no idiosyncratic edge",
+        "NKE: 28% analyst bullish, House selling",
+        "JPM: thin catalyst, mid signals",
+        "BAC: weak signal score",
+        "V: demo news too minor",
+        "ADBE: price down, 33% analyst bullish"
+      ],
+      "mode": "loose"
+    },
+    "orders": [
+      {
+        "status": "submitted",
+        "confidence": "high",
+        "rationale": "Perfect signal stack with concrete catalyst and gap-up momentum \u2014 rare alignment of smart money, retail, and news.",
+        "symbol": "NVDA",
+        "qty": 232,
+        "entry_price_est": 138.735,
+        "stop_price": 137.35,
+        "take_price": 141.51,
+        "order_id": "789eacb5-78c7-43ec-8a4c-e6ace7383595"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Clean catalyst + smart-money combo with strong premarket follow-through on upgrade news.",
+        "symbol": "DIS",
+        "qty": 241,
+        "entry_price_est": 134.035,
+        "stop_price": 132.69,
+        "take_price": 136.72,
+        "order_id": "90a43b14-537f-4a52-b826-4a5af1a44121"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Strong smart-money stack despite minor European headline headwind; retail momentum building.",
+        "symbol": "PLTR",
+        "qty": 155,
+        "entry_price_est": 207.72,
+        "stop_price": 205.64,
+        "take_price": 211.87,
+        "order_id": "3671dd5d-6e13-4c90-87a1-a14ced2aa4bf"
+      }
+    ]
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-23",
+    "ts": "2026-12-23T19:32:11.958817Z",
+    "status": "ok",
+    "note": "3 orders submitted"
   }
 ]
