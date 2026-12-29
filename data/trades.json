@@ -37344,5 +37344,12 @@
     "ts": "2026-12-29T21:46:04.987477Z",
     "status": "blocked",
     "note": "Market is closed."
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-29",
+    "ts": "2026-12-29T23:58:01.139012Z",
+    "status": "eod_workflow_started",
+    "note": "event=schedule run_id=52641364888"
   }
 ]
