@@ -37209,5 +37209,119 @@
     "ts": "2026-12-29T02:06:41.766304Z",
     "status": "ok",
     "note": "closed 0 positions, 0 round-trips"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-29",
+    "ts": "2026-12-29T20:41:47.938666Z",
+    "status": "workflow_started",
+    "note": "event=schedule run_id=52609536222"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-29",
+    "ts": "2026-12-29T20:42:04.202602Z",
+    "status": "deps_ready",
+    "note": "pip install completed"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-29",
+    "ts": "2026-12-29T20:42:06.034200Z",
+    "status": "imports_ok",
+    "note": "src.* all importable"
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-29",
+    "ts": "2026-12-29T20:42:08.194688Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "morning",
+    "date": "2026-12-29",
+    "ts": "2026-12-29T20:43:27.747864Z",
+    "equity_start": 99992.18,
+    "picks_response": {
+      "picks": [
+        {
+          "symbol": "GOOGL",
+          "confidence": "high",
+          "catalyst": "Modest -1.38% dip offers favorable entry on a stock with best-in-class alt-data stack; no negative news",
+          "smart_money_signals": "Insider cluster buy (14 buyers, 45 buys vs 5 sells), House cluster buy (24 buys incl. Grace Meng), WSB rank #5 at 5.36x normal chatter, 86.8% analyst buy",
+          "rationale": "Perfect 10/10 alt-data score with insider + congress + retail + analyst alignment on a mild pullback \u2014 textbook mean-reversion long."
+        },
+        {
+          "symbol": "CVX",
+          "confidence": "medium",
+          "catalyst": "Record Venezuelan oil exports (325k bpd in Nov) driving +0.86% premarket strength against a weak tape",
+          "catalyst_bonus": "Insider cluster buy (9 buyers), 81% analyst buy, 87% stocktwits bullish",
+          "smart_money_signals": "Insider cluster buy (9 unique buyers), 81.2% analyst bullish, 87% stocktwits bullish on 30 msgs",
+          "rationale": "Positive news catalyst + relative strength vs down market + insider cluster buy is a stacked setup."
+        },
+        {
+          "symbol": "NVDA",
+          "confidence": "medium",
+          "catalyst": "$21.4M Digi Power X deposit for NVIDIA GPU deployment reinforces demand narrative; mild -1.33% dip entry",
+          "smart_money_signals": "Insider cluster buy (5 buyers), House cluster buy (24 buys), WSB rank #3, 87% stocktwits bullish, 81.7% analyst buy \u2014 10/10 alt-data score",
+          "rationale": "Elite alt-data stack with supportive news on a small pullback \u2014 high-probability bounce candidate."
+        }
+      ],
+      "market_take": "Broad tape weak with mega-cap tech pulling back modestly; energy showing relative strength.",
+      "skipped_movers": [
+        "AVGO: 42 insider sells overwhelms House cluster buy",
+        "AMD: 13 insider sells, 0 buys \u2014 contradicts bullish retail",
+        "PLTR: 10 insider sells and only 38% stocktwits bullish",
+        "META: 20 insider sells + Kingdom Holding divestment headline",
+        "XOM: analyst price target cut + heavy House and insider selling",
+        "INTC: only 31.5% analyst buy, House net selling",
+        "GE: House net selling 16 vs 3",
+        "NFLX: only 40% stocktwits bullish, no catalyst"
+      ],
+      "mode": "loose"
+    },
+    "orders": [
+      {
+        "status": "submitted",
+        "confidence": "high",
+        "rationale": "Perfect 10/10 alt-data score with insider + congress + retail + analyst alignment on a mild pullback \u2014 textbook mean-reversion long.",
+        "symbol": "GOOGL",
+        "qty": 115,
+        "entry_price_est": 286.05,
+        "stop_price": 283.19,
+        "take_price": 291.77,
+        "order_id": "1b9b82e4-5b8f-49d6-9220-dc5fafbbb5b8"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Positive news catalyst + relative strength vs down market + insider cluster buy is a stacked setup.",
+        "symbol": "CVX",
+        "qty": 153,
+        "entry_price_est": 214.97500000000002,
+        "stop_price": 212.83,
+        "take_price": 219.27,
+        "order_id": "1c210a45-abad-452f-8ea2-c610bf1d9679"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Elite alt-data stack with supportive news on a small pullback \u2014 high-probability bounce candidate.",
+        "symbol": "NVDA",
+        "qty": 235,
+        "entry_price_est": 140.0,
+        "stop_price": 138.6,
+        "take_price": 142.8,
+        "order_id": "b070dd73-ec4a-49f4-9f56-8afe4ae75273"
+      }
+    ]
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-29",
+    "ts": "2026-12-29T20:43:27.862494Z",
+    "status": "ok",
+    "note": "3 orders submitted"
   }
 ]
