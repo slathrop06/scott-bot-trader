@@ -1,9 +1,37 @@
 {
-  "ts": "2026-12-29T20:37:21.004256Z",
-  "equity": 99992.18,
+  "ts": "2026-12-30T01:46:02.691946Z",
+  "equity": 99994.62,
   "last_equity": 99992.18,
-  "cash": 99992.18,
-  "buying_power": 399968.72,
-  "all_time_return_pct": -0.0078,
-  "positions": []
+  "cash": 1299.01,
+  "buying_power": 281543.75,
+  "all_time_return_pct": -0.0054,
+  "positions": [
+    {
+      "symbol": "CVX",
+      "qty": 153,
+      "avg_entry_price": 214.99,
+      "current_price": 215.22,
+      "market_value": 32928.66,
+      "unrealized_pl": 35.19,
+      "unrealized_pl_pct": 0.107
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 115,
+      "avg_entry_price": 286.0639,
+      "current_price": 285.35,
+      "market_value": 32815.25,
+      "unrealized_pl": -82.1,
+      "unrealized_pl_pct": -0.25
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 235,
+      "avg_entry_price": 140.01,
+      "current_price": 140.22,
+      "market_value": 32951.7,
+      "unrealized_pl": 49.35,
+      "unrealized_pl_pct": 0.15
+    }
+  ]
 }
