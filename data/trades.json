@@ -37466,5 +37466,26 @@
     "ts": "2026-12-30T20:11:03.982795Z",
     "status": "ok",
     "note": "3 orders submitted"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-30",
+    "ts": "2026-12-30T21:07:35.730634Z",
+    "status": "intraday_workflow_started",
+    "note": "event=schedule run_id=52840120621"
+  },
+  {
+    "type": "intraday_late_attempt",
+    "date": "2026-12-30",
+    "ts": "2026-12-30T21:07:56.673917Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "intraday_late_attempt",
+    "date": "2026-12-30",
+    "ts": "2026-12-30T21:07:56.914192Z",
+    "status": "blocked",
+    "note": "Market is closed."
   }
 ]
