@@ -37351,5 +37351,120 @@
     "ts": "2026-12-29T23:58:01.139012Z",
     "status": "eod_workflow_started",
     "note": "event=schedule run_id=52641364888"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-30",
+    "ts": "2026-12-30T20:09:09.898338Z",
+    "status": "workflow_started",
+    "note": "event=schedule run_id=52830437805"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-30",
+    "ts": "2026-12-30T20:09:30.654590Z",
+    "status": "deps_ready",
+    "note": "pip install completed"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-30",
+    "ts": "2026-12-30T20:09:33.101599Z",
+    "status": "imports_ok",
+    "note": "src.* all importable"
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-30",
+    "ts": "2026-12-30T20:09:35.667304Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "morning",
+    "date": "2026-12-30",
+    "ts": "2026-12-30T20:11:03.893077Z",
+    "equity_start": 98073.54,
+    "picks_response": {
+      "picks": [
+        {
+          "symbol": "NVDA",
+          "confidence": "high",
+          "catalyst": "Down -2.9% premarket on Itau BBA PT cut, but target still $168 (well above $135) \u2014 oversold dip in strongest alt-data name",
+          "smart_money_signals": "Insider cluster buy (5 buyers), House cluster buy (21 buys), 82% analyst buy, top-3 WSB, 69% stocktwits bullish \u2014 9/10 composite score",
+          "rationale": "Best smart-money stack in the universe buying the dip; +2%/-1% bracket is tight vs typical NVDA range giving asymmetric reward."
+        },
+        {
+          "symbol": "CAT",
+          "confidence": "medium",
+          "catalyst": "Pullback -2% with no negative news; House cluster buying industrial on tariff/infra tailwind narrative",
+          "smart_money_signals": "House cluster buy (5 buys by Newhouse & McBath, 5:1 buy/sell), Stocktwits 100% bullish on 30 msgs, 61.8% analyst buy",
+          "rationale": "Clean smart-money setup with no contradicting news and perfect stocktwits sentiment on an orderly dip."
+        },
+        {
+          "symbol": "MS",
+          "confidence": "medium",
+          "catalyst": "Modest -1.5% dip with constructive Riot Platforms credit facility news (fee income)",
+          "smart_money_signals": "Insider cluster buy (5 distinct buyers, 5:1 buy/sell ratio over 30d), 61.8% analyst buy",
+          "rationale": "Rare 5-insider cluster buy at financials with net-positive news flow; low-beta bounce candidate."
+        }
+      ],
+      "market_take": "Broad risk-off tape with every mover red; leaning into highest-quality smart-money dips rather than chasing catalysts.",
+      "skipped_movers": [
+        "META: 20 insider sells + negative AI officer headline \u2014 skip despite WSB spike",
+        "AVGO: 42 insider sells overwhelms House cluster buy",
+        "AMZN: insider selling + Medicaid headline risk",
+        "ORCL: $15.7B debt-funded chip loan read as leverage risk, stocktwits only 36% bullish",
+        "INTC: House net selling, 31% analyst buy, vague M&A hint",
+        "NKE: 28% analyst buy, 30% stocktwits \u2014 weak hands",
+        "ADBE: 33% analyst buy and 38% stocktwits override insider cluster",
+        "AAPL: heavy insider selling, no catalyst",
+        "IWM: 0/10 alt-data, index proxy",
+        "GS/HD: thin alt-data signals vs better alternatives"
+      ],
+      "mode": "loose"
+    },
+    "orders": [
+      {
+        "status": "submitted",
+        "confidence": "high",
+        "rationale": "Best smart-money stack in the universe buying the dip; +2%/-1% bracket is tight vs typical NVDA range giving asymmetric reward.",
+        "symbol": "NVDA",
+        "qty": 238,
+        "entry_price_est": 135.925,
+        "stop_price": 134.57,
+        "take_price": 138.64,
+        "order_id": "eea7c792-c442-4839-b53e-1e8368beeffd"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Clean smart-money setup with no contradicting news and perfect stocktwits sentiment on an orderly dip.",
+        "symbol": "CAT",
+        "qty": 57,
+        "entry_price_est": 567.5799999999999,
+        "stop_price": 561.9,
+        "take_price": 578.93,
+        "order_id": "cf6c68f2-94d4-4696-b420-4c14f5539d19"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Rare 5-insider cluster buy at financials with net-positive news flow; low-beta bounce candidate.",
+        "symbol": "MS",
+        "qty": 196,
+        "entry_price_est": 164.47000000000003,
+        "stop_price": 162.83,
+        "take_price": 167.76,
+        "order_id": "a2df03a2-fa92-43fb-bc42-12eb66947b42"
+      }
+    ]
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-30",
+    "ts": "2026-12-30T20:11:03.982795Z",
+    "status": "ok",
+    "note": "3 orders submitted"
   }
 ]
