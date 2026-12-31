@@ -37526,5 +37526,120 @@
     "ts": "2026-12-31T00:11:55.397751Z",
     "status": "ok",
     "note": "closed 5 positions, 0 round-trips"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-31",
+    "ts": "2026-12-31T20:28:22.881935Z",
+    "status": "workflow_started",
+    "note": "event=schedule run_id=53033365957"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-31",
+    "ts": "2026-12-31T20:28:38.538730Z",
+    "status": "deps_ready",
+    "note": "pip install completed"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2026-12-31",
+    "ts": "2026-12-31T20:28:40.389793Z",
+    "status": "imports_ok",
+    "note": "src.* all importable"
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-31",
+    "ts": "2026-12-31T20:28:41.989140Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "morning",
+    "date": "2026-12-31",
+    "ts": "2026-12-31T20:29:47.879702Z",
+    "equity_start": 98154.93,
+    "picks_response": {
+      "picks": [
+        {
+          "symbol": "TSLA",
+          "confidence": "high",
+          "catalyst": "Only green name in a red tape (+1.02% vs market down ~1%), with Baird outlining 2027 catalysts (robotaxi expansion, Optimus ramp)",
+          "smart_money_signals": "Insider cluster buy (3 buyers, 4 buys vs 3 sells), House cluster buy (13 buys by Cisneros + McBath vs 2 sells), WSB 2.06x normal chatter at rank #7 \u2014 alt-data score 9/10",
+          "rationale": "Rare stack of positive relative strength + insider cluster + congressional cluster + WSB surge \u2014 best setup on the board by a wide margin"
+        },
+        {
+          "symbol": "CAT",
+          "confidence": "medium",
+          "catalyst": "Modest -1% pullback with no negative news, offering a buyable dip",
+          "smart_money_signals": "House cluster buy (5 buys from Newhouse + McBath vs 1 sell), Stocktwits 100% bullish on 30 msgs \u2014 alt-data score 4/10",
+          "rationale": "Clean smart-money setup (congressional cluster + unanimous retail sentiment) with no disqualifiers on a shallow dip"
+        },
+        {
+          "symbol": "DIS",
+          "confidence": "medium",
+          "catalyst": "Workforce reduction news (1,500 cuts) is a cost-cutting positive; shallow -1.36% dip",
+          "smart_money_signals": "Insider cluster buy TRUE (8 buyers, 24 buys), 87% analyst bullish (11SB/23B), Stocktwits 83% bullish \u2014 alt-data score 5/10",
+          "rationale": "Insider cluster buy with 8 distinct buyers is a strong conviction signal paired with bullish restructuring headline"
+        }
+      ],
+      "market_take": "Broad tape is red with mega-caps selling off ~1-3%; TSLA is the standout green name with multi-signal confirmation.",
+      "skipped_movers": [
+        "GE: -3% dump with House net selling 16, contradicts bullish Stocktwits",
+        "V: heavy insider selling 7 sells by 4 insiders \u2014 skip",
+        "AVGO: 42 insider sells from 5 insiders overwhelms House cluster",
+        "AMD: 13 insider sells outweighs House cluster buy",
+        "PLTR: 10 insider sells by 4 insiders despite record-high news",
+        "INTC: House net selling + only 31% analyst bullish",
+        "SBUX: analysts only 44% bullish, weak conviction",
+        "SHOP: House net selling contradicts retail bullishness",
+        "ORCL/MA/HD: decent but no distinct edge vs top picks",
+        "QQQ: index ETF, prefer single-name alpha"
+      ],
+      "mode": "loose"
+    },
+    "orders": [
+      {
+        "status": "submitted",
+        "confidence": "high",
+        "rationale": "Rare stack of positive relative strength + insider cluster + congressional cluster + WSB surge \u2014 best setup on the board by a wide margin",
+        "symbol": "TSLA",
+        "qty": 83,
+        "entry_price_est": 387.7,
+        "stop_price": 383.82,
+        "take_price": 395.45,
+        "order_id": "a251cd8d-a821-4693-92f8-85f008395dd5"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Clean smart-money setup (congressional cluster + unanimous retail sentiment) with no disqualifiers on a shallow dip",
+        "symbol": "CAT",
+        "qty": 56,
+        "entry_price_est": 573.365,
+        "stop_price": 567.63,
+        "take_price": 584.83,
+        "order_id": "431779ac-7da8-4ed8-aca0-d7f1a1a36825"
+      },
+      {
+        "status": "submitted",
+        "confidence": "medium",
+        "rationale": "Insider cluster buy with 8 distinct buyers is a strong conviction signal paired with bullish restructuring headline",
+        "symbol": "DIS",
+        "qty": 246,
+        "entry_price_est": 131.2,
+        "stop_price": 129.89,
+        "take_price": 133.82,
+        "order_id": "832e3389-70aa-44cd-903f-3f7aa69c16fd"
+      }
+    ]
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2026-12-31",
+    "ts": "2026-12-31T20:29:47.918382Z",
+    "status": "ok",
+    "note": "3 orders submitted"
   }
 ]
