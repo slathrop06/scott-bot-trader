@@ -1,28 +1,28 @@
 {
-  "ts": "2027-01-01T01:30:29.569164Z",
-  "equity": 97973.99,
-  "last_equity": 98652.17,
-  "cash": 32943.79,
-  "buying_power": 287990.28,
-  "all_time_return_pct": -2.026,
+  "ts": "2027-01-01T20:39:57.909644Z",
+  "equity": 98055.81,
+  "last_equity": 98055.81,
+  "cash": 32939.12,
+  "buying_power": 288187.88,
+  "all_time_return_pct": -1.9442,
   "positions": [
     {
       "symbol": "DIS",
       "qty": 246,
       "avg_entry_price": 132.89,
-      "current_price": 132.9,
-      "market_value": 32693.4,
-      "unrealized_pl": 2.46,
-      "unrealized_pl_pct": 0.008
+      "current_price": 133.12,
+      "market_value": 32747.52,
+      "unrealized_pl": 56.58,
+      "unrealized_pl_pct": 0.173
     },
     {
       "symbol": "TSLA",
       "qty": 83,
       "avg_entry_price": 391.4578,
-      "current_price": 389.6,
-      "market_value": 32336.8,
-      "unrealized_pl": -154.2,
-      "unrealized_pl_pct": -0.475
+      "current_price": 389.99,
+      "market_value": 32369.17,
+      "unrealized_pl": -121.83,
+      "unrealized_pl_pct": -0.375
     }
   ]
 }
