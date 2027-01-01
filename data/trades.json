@@ -37669,5 +37669,40 @@
     "ts": "2026-12-31T23:55:31.121950Z",
     "status": "eod_workflow_started",
     "note": "event=schedule run_id=53058482259"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2027-01-01",
+    "ts": "2027-01-01T20:45:48.677222Z",
+    "status": "workflow_started",
+    "note": "event=schedule run_id=53197222862"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2027-01-01",
+    "ts": "2027-01-01T20:46:07.450789Z",
+    "status": "deps_ready",
+    "note": "pip install completed"
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2027-01-01",
+    "ts": "2027-01-01T20:46:09.759816Z",
+    "status": "imports_ok",
+    "note": "src.* all importable"
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2027-01-01",
+    "ts": "2027-01-01T20:46:12.095471Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "morning_attempt",
+    "date": "2027-01-01",
+    "ts": "2027-01-01T20:46:12.165418Z",
+    "status": "blocked",
+    "note": "Market is closed."
   }
 ]
