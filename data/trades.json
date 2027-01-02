@@ -37725,5 +37725,41 @@
     "ts": "2027-01-01T21:38:16.994245Z",
     "status": "blocked",
     "note": "Market is closed."
+  },
+  {
+    "type": "infra_attempt",
+    "date": "2027-01-02",
+    "ts": "2027-01-02T00:19:09.467202Z",
+    "status": "eod_workflow_started",
+    "note": "event=schedule run_id=53221961672"
+  },
+  {
+    "type": "eod_attempt",
+    "date": "2027-01-02",
+    "ts": "2027-01-02T00:19:27.859437Z",
+    "status": "started",
+    "note": ""
+  },
+  {
+    "type": "eod",
+    "date": "2027-01-02",
+    "ts": "2027-01-02T00:19:27.975153Z",
+    "equity_end": 98055.81,
+    "daily_pnl_usd": 0.0,
+    "daily_pct": 0.0,
+    "flatten": {
+      "closed": [
+        "DIS",
+        "TSLA"
+      ],
+      "raw_response_count": 2
+    }
+  },
+  {
+    "type": "eod_attempt",
+    "date": "2027-01-02",
+    "ts": "2027-01-02T00:19:28.032010Z",
+    "status": "ok",
+    "note": "closed 2 positions, 0 round-trips"
   }
 ]
